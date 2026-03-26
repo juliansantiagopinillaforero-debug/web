@@ -1,0 +1,4 @@
+body {
+background-color: rgb(red, green, blue);
+background-image: linear-gradient(rgb(240, 240, 119))(rgb(110, 110, 248));
+background-size: 100%;}
