@@ -1,0 +1,16 @@
+body {
+background-color: rgb(red, green, blue);
+background-image: linear-gradient(rgb(240, 240, 119))(rgb(110, 110, 248));
+background-size: 100%;}
+
+h1{
+    color: rgb(251, 251, 121);
+}
+
+h2{
+    color: beige;
+}
+
+h3{
+    color: aqua;
+}
